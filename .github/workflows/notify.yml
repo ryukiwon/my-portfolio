@@ -1,0 +1,50 @@
+# 저장소에 있는 collected.json을 Discord로 보내는 워크플로 (수동 실행 전용)
+# - 수집은 다시 하지 않고, 커밋된 collected.json만 사용합니다.
+# - Webhook 주소는 Repository Secret DISCORD_WEBHOOK_URL에서만 읽습니다.
+name: Discord 알림 보내기
+
+on:
+  workflow_dispatch: # Actions 탭의 "Run workflow" 버튼으로만 실행 (예약 실행 없음)
+
+# 저장소 코드를 읽는 권한만 부여 (쓰기 권한 없음)
+permissions:
+  contents: read
+
+# 버튼을 여러 번 눌러도 동시에 두 번 전송되지 않도록 한 번에 하나만 실행
+concurrency:
+  group: discord-notify
+  cancel-in-progress: false
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: 저장소 내려받기
+        uses: actions/checkout@v5
+        with:
+          persist-credentials: false # 이후 단계에 GitHub 토큰을 남기지 않음
+
+      - name: Python 3.12 준비
+        uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: 라이브러리 설치
+        run: python -m pip install -r requirements.txt
+
+      - name: collected.json 확인
+        run: |
+          if [ ! -f collected.json ]; then
+            echo "::error::collected.json이 저장소에 없습니다. 로컬에서 py collector.py 실행 후 커밋·푸시해 주세요."
+            exit 1
+          fi
+          echo "collected.json 확인 완료"
+
+      - name: Discord로 전송
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          PYTHONUTF8: "1"
+          PYTHONIOENCODING: utf-8
+        # --send를 붙여 비대화형으로 1회 전송, 입력은 /dev/null로 막아 대기하지 않음
+        run: python discord_bot.py --send < /dev/null
