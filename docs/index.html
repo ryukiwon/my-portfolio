@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 채우기: 탭 제목과 공유 설명 -->
+  <title>류기원 · 포트폴리오</title>
+  <meta name="description" content="풀스택 개발을 향해 가는 류기원의 포트폴리오">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="layout">
+    <!-- 왼쪽: 스크롤해도 고정되는 프로필 -->
+    <aside class="side">
+      <div class="side-top">
+        <!-- 채우기: 이름, 전공·관심 분야, 한 줄 소개 -->
+        <h1>류기원</h1>
+        <p class="field">바이브코딩</p>
+        <p class="lead">풀스택 개발자를 목표로 하고 있어요.</p>
+        <nav class="toc" aria-label="섹션 이동">
+          <a href="#about" data-spy>소개</a>
+          <a href="#skills" data-spy>기술·도구</a>
+          <a href="#projects" data-spy>프로젝트</a>
+          <a href="#contact" data-spy>연락처</a>
+        </nav>
+      </div>
+      <div class="side-bottom">
+        <!-- 채우기: 없는 항목은 줄째로 지우세요 -->
+        <a href="https://github.com/ryukiwon">GitHub</a>
+        <button type="button" data-mode-toggle aria-label="밝은 화면과 어두운 화면 전환">화면 전환</button>
+      </div>
+    </aside>
+
+    <!-- 오른쪽: 내용 -->
+    <main class="content">
+      <section id="about">
+        <h2>소개</h2>
+        <!-- 채우기: 내가 준 정보로 2~3문장 -->
+        <p class="prose">안녕하세요, 류기원입니다. 바이브코딩에 관심을 두고 AI와 함께 서비스를 만들어 보고 있어요. 자바와 파이썬, 피그마를 써 봤고, 앞으로 풀스택 개발자로 성장하고 싶어요.</p>
+      </section>
+
+      <section id="skills">
+        <h2>기술·도구</h2>
+        <div class="skill-cols">
+          <div>
+            <h3>써 본 것</h3>
+            <ul class="pills">
+              <li>OpenCode</li>
+              <li>Git</li>
+              <li>GitHub Pages</li>
+              <!-- 채우기: 써 본 도구를 한 줄씩 추가 -->
+              <li>자바</li>
+              <li>파이썬</li>
+              <li>피그마</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects">
+        <h2>프로젝트</h2>
+        <div class="projects">
+          <!-- 프로젝트 카드 시작: 이 블록을 복사해 아래에 붙이면 카드가 추가됩니다 -->
+          <article class="project">
+            <span class="period">2026</span>
+            <div>
+              <h3><a href="./">포트폴리오 사이트</a></h3>
+              <p>OpenCode로 AI와 함께 만들고 GitHub Pages로 배포한 내 포트폴리오 사이트예요.</p>
+              <p class="role">내 역할 · 기획, 내용 작성, 배포</p>
+              <ul class="pills small"><li>OpenCode</li><li>Git</li><li>GitHub Pages</li></ul>
+            </div>
+          </article>
+          <!-- 프로젝트 카드 끝 -->
+
+          <!-- 프로젝트 카드 시작 -->
+          <article class="project">
+            <span class="period"></span>
+            <div>
+              <h3><a href="https://seoul-sai.vercel.app/">서울사이 · 나에게 맞는 동네 찾기</a></h3>
+              <p>예산과 생활 우선순위로 서울 동네를 비교해 볼 수 있는 웹 서비스예요.</p>
+            </div>
+          </article>
+          <!-- 프로젝트 카드 끝 -->
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>연락처</h2>
+        <p class="prose">편하게 연락 주세요.</p>
+        <ul class="contact">
+          <!-- 채우기: 없는 항목은 줄째로 지우세요 -->
+          <li><span>GitHub</span><a href="https://github.com/ryukiwon">github.com/ryukiwon</a></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <script src="script.js" defer></script>
+</body>
+</html>
