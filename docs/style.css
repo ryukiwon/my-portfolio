@@ -85,6 +85,9 @@ a { color: inherit; }
 .project p { margin: 6px 0 0; color: var(--ink-2); }
 .role { font-size: 14px; color: var(--muted) !important; }
 .project .pills { margin-top: 12px; }
+.project .links { margin-top: 12px; font-size: 14px; }
+.project .links a { color: var(--ink-2); text-underline-offset: 3px; }
+.project .links a:hover { color: var(--accent); }
 
 .contact { list-style: none; margin: 16px 0 0; padding: 0; }
 .contact li { display: grid; grid-template-columns: 80px 1fr; padding: 8px 0; border-bottom: 1px solid var(--line); }
