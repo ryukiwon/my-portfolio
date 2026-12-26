@@ -3,165 +3,99 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 채우기: 탭 제목과 공유 설명 -->
   <title>류기원 · 포트폴리오</title>
-  <meta name="description" content="AI와 함께 서비스를 만드는 류기원의 포트폴리오">
-  <meta name="theme-color" content="#0b0b0c">
+  <meta name="description" content="풀스택 개발을 향해 가는 류기원의 포트폴리오">
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap">
   <link rel="stylesheet" href="style.css">
-  <script>document.documentElement.classList.add('js');try{var m=localStorage.getItem('portfolio-mode');if(m)document.documentElement.dataset.mode=m}catch(e){}</script>
 </head>
 <body>
-  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <div class="layout">
+    <!-- 왼쪽: 스크롤해도 고정되는 프로필 -->
+    <aside class="side">
+      <div class="side-top">
+        <!-- 채우기: 이름, 전공·관심 분야, 한 줄 소개 -->
+        <h1>류기원</h1>
+        <p class="field">바이브코딩</p>
+        <p class="lead">풀스택 개발자를 목표로 하고 있어요.</p>
+        <nav class="toc" aria-label="섹션 이동">
+          <a href="#about" data-spy>소개</a>
+          <a href="#skills" data-spy>기술·도구</a>
+          <a href="#projects" data-spy>프로젝트</a>
+          <a href="#contact" data-spy>연락처</a>
+        </nav>
+      </div>
+      <div class="side-bottom">
+        <!-- 채우기: 없는 항목은 줄째로 지우세요 -->
+        <a href="https://github.com/ryukiwon">GitHub</a>
+        <button type="button" data-mode-toggle aria-label="밝은 화면과 어두운 화면 전환">화면 전환</button>
+      </div>
+    </aside>
 
-  <header class="top">
-    <a class="brand" href="#top">류기원<span>/ Portfolio</span></a>
-    <nav class="nav" aria-label="섹션 이동">
-      <a href="#about" data-spy>소개</a>
-      <a href="#projects" data-spy>프로젝트</a>
-      <a href="#awards" data-spy>수상·활동</a>
-      <a href="#contact" data-spy>연락처</a>
-    </nav>
-    <button class="mode" type="button" data-mode-toggle aria-label="밝은 화면과 어두운 화면 전환">
-      <span class="mode-dot" aria-hidden="true"></span><span class="mode-label">화면</span>
-    </button>
-  </header>
+    <!-- 오른쪽: 내용 -->
+    <main class="content">
+      <section id="about">
+        <h2>소개</h2>
+        <!-- 채우기: 내가 준 정보로 2~3문장 -->
+        <p class="prose">안녕하세요, 류기원입니다. 바이브코딩에 관심을 두고 AI와 함께 서비스를 만들어 보고 있어요. 자바와 파이썬, 피그마를 써 봤고, 앞으로 풀스택 개발자로 성장하고 싶어요.</p>
+      </section>
 
-  <main id="main">
-    <!-- 첫 화면 -->
-    <section class="hero" id="top">
-      <h1 class="hero-title">
-        <span class="line"><span data-hero>AI와 함께</span></span>
-        <span class="line"><span data-hero>서비스를 만듭니다.</span></span>
-      </h1>
-      <p class="hero-lead" data-hero>안녕하세요, 류기원입니다. 기획부터 프론트엔드, 백엔드, 배포까지 직접 해 보며 해커톤과 동아리에서 결과를 만들어 왔어요.</p>
-      <dl class="facts" data-hero>
-        <div><dt>대표 작업</dt><dd>서울사이</dd></div>
-        <div><dt>주 언어</dt><dd>자바 · 파이썬</dd></div>
-      </dl>
-    </section>
-
-    <!-- 소개 -->
-    <section class="block" id="about">
-      <header class="block-head" data-reveal>
-        <p class="eyebrow"><span class="num">01</span><span class="rule"></span>소개</p>
-        <h2>배우면서 바로 만드는 편이에요</h2>
-      </header>
-      <div class="about-grid">
-        <p class="prose" data-reveal>바이브코딩에 관심을 두고 AI와 함께 서비스를 만들어 보고 있어요. 자바와 파이썬, 피그마를 써 봤고, 앞으로 풀스택 개발자로 성장하고 싶어요.</p>
-        <div class="skills" data-reveal>
+      <section id="skills">
+        <h2>기술·도구</h2>
+        <div class="skill-cols">
           <div>
-            <h3>언어</h3>
-            <ul class="tags"><li>자바</li><li>파이썬</li></ul>
-          </div>
-          <div>
-            <h3>도구</h3>
-            <ul class="tags"><li>Git</li><li>GitHub Pages</li><li>피그마</li><li>OpenCode</li></ul>
+            <h3>써 본 것</h3>
+            <ul class="pills">
+              <li>OpenCode</li>
+              <li>Git</li>
+              <li>GitHub Pages</li>
+              <!-- 채우기: 써 본 도구를 한 줄씩 추가 -->
+              <li>자바</li>
+              <li>파이썬</li>
+              <li>피그마</li>
+            </ul>
           </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- 프로젝트 -->
-    <section class="block" id="projects">
-      <header class="block-head" data-reveal>
-        <p class="eyebrow"><span class="num">02</span><span class="rule"></span>프로젝트</p>
-        <h2>만든 것들</h2>
-      </header>
-      <ol class="index">
-        <!-- 프로젝트 시작: 이 <li> 블록을 복사하면 항목이 추가됩니다 -->
-        <li class="entry" data-reveal>
-          <span class="entry-num">01</span>
-          <div class="entry-body">
-            <h3><a href="https://seoul-sai.vercel.app/">서울사이 · 나에게 맞는 동네 찾기<span class="arrow" aria-hidden="true">→</span></a></h3>
-            <p>예산과 생활 우선순위로 서울 동네를 비교해 볼 수 있는 웹 서비스예요. 공공데이터로 동네별 주거비와 역까지 걷는 시간을 비교하고, 지도에서 추천 동네를 보여 줘요.</p>
-            <p class="meta">내 역할 · 기획, 프론트엔드, 백엔드, API 연동</p>
-            <ul class="tags small"><li>React</li><li>TypeScript</li><li>Vite</li><li>Leaflet</li><li>공공데이터 API</li><li>Vercel</li></ul>
-            <p class="links"><a href="https://github.com/ryukiwon/housing">GitHub 저장소</a></p>
-          </div>
-          <span class="entry-side"><span>2026</span><span class="badge">장려상</span></span>
-        </li>
-        <!-- 프로젝트 끝 -->
+      <section id="projects">
+        <h2>프로젝트</h2>
+        <div class="projects">
+          <!-- 프로젝트 카드 시작: 이 블록을 복사해 아래에 붙이면 카드가 추가됩니다 -->
+          <article class="project">
+            <span class="period">2026</span>
+            <div>
+              <h3><a href="./">포트폴리오 사이트</a></h3>
+              <p>OpenCode로 AI와 함께 만들고 GitHub Pages로 배포한 내 포트폴리오 사이트예요.</p>
+              <p class="role">내 역할 · 기획, 내용 작성, 배포</p>
+              <ul class="pills small"><li>OpenCode</li><li>Git</li><li>GitHub Pages</li></ul>
+            </div>
+          </article>
+          <!-- 프로젝트 카드 끝 -->
 
-        <li class="entry" data-reveal>
-          <span class="entry-num">02</span>
-          <div class="entry-body">
-            <h3><a href="./">포트폴리오 사이트<span class="arrow" aria-hidden="true">→</span></a></h3>
-            <p>AI와 함께 만들고 GitHub Pages로 배포한 지금 보고 계신 사이트예요.</p>
-            <p class="meta">내 역할 · 기획, 내용 작성, 배포</p>
-            <ul class="tags small"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
-          </div>
-          <span class="entry-side"><span>2026</span></span>
-        </li>
-      </ol>
-    </section>
+          <!-- 프로젝트 카드 시작 -->
+          <article class="project">
+            <span class="period"></span>
+            <div>
+              <h3><a href="https://seoul-sai.vercel.app/">서울사이 · 나에게 맞는 동네 찾기</a></h3>
+              <p>예산과 생활 우선순위로 서울 동네를 비교해 볼 수 있는 웹 서비스예요.</p>
+            </div>
+          </article>
+          <!-- 프로젝트 카드 끝 -->
+        </div>
+      </section>
 
-    <!-- 수상·활동 -->
-    <section class="block" id="awards">
-      <header class="block-head" data-reveal>
-        <p class="eyebrow"><span class="num">03</span><span class="rule"></span>수상·활동</p>
-        <h2>해커톤과 동아리</h2>
-      </header>
-      <div class="filters" role="group" aria-label="분류 고르기" data-reveal>
-        <button type="button" class="is-on" data-filter="all" aria-pressed="true">전체</button>
-        <button type="button" data-filter="hackathon" aria-pressed="false">해커톤</button>
-        <button type="button" data-filter="club" aria-pressed="false">동아리</button>
-      </div>
-      <ol class="index awards">
-        <li class="entry" data-cat="hackathon" data-reveal>
-          <span class="entry-num">01</span>
-          <div class="entry-body">
-            <h3>2026년 대전시대(市大) 청년 로컬 창업 해커톤</h3>
-            <p>대전대학교 앵커사업단 · 우수상(대전신용보증재단 이사장상)</p>
-          </div>
-          <span class="entry-side"><span>2026.12</span><span class="badge">우수상</span></span>
-        </li>
-        <li class="entry" data-cat="hackathon" data-reveal>
-          <span class="entry-num">02</span>
-          <div class="entry-body">
-            <h3>2026 서울AI디지털배움터 청년 해커톤</h3>
-            <p>서울특별시 · 서울AI재단 · 장려상(서울사이)</p>
-          </div>
-          <span class="entry-side"><span>2026.11</span><span class="badge">장려상</span></span>
-        </li>
-        <li class="entry" data-cat="club" data-reveal>
-          <span class="entry-num">03</span>
-          <div class="entry-body">
-            <h3>2026년 AI·OSS 프로젝트 동아리</h3>
-            <p>대전대학교 SW중심대학사업단 · 동아리 운영 · 성과보고회 최우수상(1등)</p>
-          </div>
-          <span class="entry-side"><span>2026.10–11</span><span class="badge">최우수상</span></span>
-        </li>
-        <li class="entry" data-cat="hackathon" data-reveal>
-          <span class="entry-num">04</span>
-          <div class="entry-body">
-            <h3>2026 K-HACKATHON for Global</h3>
-            <p>한국컴퓨터정보학회 · 플렉스튜디오(Flextudio) 사장상</p>
-          </div>
-          <span class="entry-side"><span>2026.07</span><span class="badge">사장상</span></span>
-        </li>
-      </ol>
-    </section>
-
-    <!-- 연락처 -->
-    <section class="block contact" id="contact">
-      <header class="block-head" data-reveal>
-        <p class="eyebrow"><span class="num">04</span><span class="rule"></span>연락처</p>
-        <h2>편하게 연락 주세요</h2>
-      </header>
-      <a class="mail" href="mailto:ikemyname@naver.com" data-reveal>ikemyname@naver.com<span class="arrow" aria-hidden="true">→</span></a>
-      <ul class="contact-list" data-reveal>
-        <li><span>GitHub</span><a href="https://github.com/ryukiwon">github.com/ryukiwon</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer class="foot">
-    <span>© 2026 류기원</span>
-    <a href="#top">맨 위로 ↑</a>
-  </footer>
-
+      <section id="contact">
+        <h2>연락처</h2>
+        <p class="prose">편하게 연락 주세요.</p>
+        <ul class="contact">
+          <!-- 채우기: 없는 항목은 줄째로 지우세요 -->
+          <li><span>GitHub</span><a href="https://github.com/ryukiwon">github.com/ryukiwon</a></li>
+        </ul>
+      </section>
+    </main>
+  </div>
   <script src="script.js" defer></script>
 </body>
 </html>
